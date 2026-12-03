@@ -3,7 +3,7 @@
 require 'redmine'
 
 require_relative 'lib/redmine_issue_templates/version'
-require_relative 'lib/redmine_issue_templates/settings'
+require_relative 'lib/redmine_issue_templates'
 require_relative 'lib/redmine_issue_templates/checklist_seed'
 require_relative 'lib/redmine_issue_templates/hooks'
 require_relative 'lib/redmine_issue_templates/issue_form'
@@ -11,7 +11,7 @@ require_relative 'lib/redmine_issue_templates/template_factory'
 require_relative 'lib/redmine_issue_templates/safe_custom_fields'
 require_relative 'lib/redmine_issue_templates/apply_payload'
 require_relative 'lib/redmine_issue_templates/template_writer'
-require_relative 'lib/redmine_issue_templates/template_crud'
+require_relative 'lib/redmine_issue_templates/template_crud_actions'
 
 Redmine::Plugin.register :redmine_issue_templates do
   name 'Issue Templates'
